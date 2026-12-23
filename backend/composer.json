@@ -1,0 +1,17 @@
+{
+  "name": "zip-uploader/backend",
+  "description": "Large ZIP File Chunk Upload and Resume System - PHP 8.2+ Backend",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*",
+    "ext-json": "*",
+    "ext-hash": "*",
+    "ext-zip": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
